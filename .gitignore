@@ -1,0 +1,20 @@
+# Virtual environment — like vendor/ in Laravel, never commit this
+venv/
+
+# .env contains secrets/local config — never commit it
+.env
+
+# Python bytecode cache — auto-generated, like Laravel's bootstrap/cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Pytest cache
+.pytest_cache/
+
+# Editor folders
+.vscode/
+.idea/
+
+# Claude Code memory files — local only
+.claude/

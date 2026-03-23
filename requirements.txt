@@ -1,0 +1,18 @@
+# requirements.txt — Python's equivalent of composer.json
+# Lists all external packages this project needs.
+#
+# Install everything here with:   pip install -r requirements.txt
+# Update this file after installs: pip freeze > requirements.txt
+
+# python-dotenv loads .env files into environment variables
+# This is the Python equivalent of vlucas/phpdotenv (used internally by Laravel)
+python-dotenv==1.1.0
+
+# requests is the standard HTTP client library — like Guzzle in Laravel
+# It handles GET/POST requests, timeouts, redirects, SSL, etc.
+requests==2.32.5
+
+# pytest is the standard Python testing framework — like PHPUnit in Laravel
+# Run tests with: pytest
+# Run with verbose output: pytest -v
+pytest==9.0.2
